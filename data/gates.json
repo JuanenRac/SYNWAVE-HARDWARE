@@ -1,0 +1,29 @@
+{
+  "gates": [
+    {
+      "id": "G0",
+      "state": "open"
+    },
+    {
+      "id": "G1",
+      "state": "open"
+    },
+    {
+      "id": "G2",
+      "state": "open"
+    },
+    {
+      "id": "G3",
+      "state": "open"
+    },
+    {
+      "id": "G4",
+      "state": "open"
+    },
+    {
+      "id": "G5",
+      "state": "open"
+    }
+  ],
+  "fabrication_allowed": false
+}

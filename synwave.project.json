@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "ecosystem": "SYNWAVE",
+  "name": "SYNWAVE-HARDWARE",
+  "version": "0.0.1",
+  "role": "Carrier board, converters, clocks and interlock design",
+  "stack": "KiCad",
+  "technologies": [
+    "KiCad",
+    "Carrier",
+    "Design files"
+  ],
+  "deployment_target": "Carrier board",
+  "maturity": "scaffolding",
+  "evidence": "none",
+  "hardware_bound": true,
+  "family": "Hardware",
+  "parent": "SYNWAVE-CORE",
+  "native_version": "0.0.1",
+  "build": "python -m unittest discover -s tests",
+  "notes": "Repository skeleton. Design folders and a gate list that keeps fabrication blocked; test. Nothing has run on SYNWAVE hardware."
+}
