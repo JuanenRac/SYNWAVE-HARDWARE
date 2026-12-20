@@ -1,6 +1,6 @@
 # =============================================================================
 # SYNWAVE - tools/check_gates.py
-# Copyright (C) 2026 JuanenRac (Electro Hobby 3D)
+# Copyright (C) 2026 JuanenRac (Electro Hobby 3D) <electrohobby3d@gmail.com>
 # CERN-OHL-S-2.0 - see LICENSE
 # =============================================================================
 """Fabrication is allowed only when every design gate is closed."""
