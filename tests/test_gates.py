@@ -22,6 +22,14 @@ class GatesTest(unittest.TestCase):
         status = {"gates": [{"id": "G0", "state": "open"}], "fabrication_allowed": True}
         self.assertTrue(problems(status))
 
+    def test_every_gate_is_listed_once(self):
+        status = json.loads(DATA.read_text(encoding="utf-8"))
+        self.assertEqual([gate["id"] for gate in status["gates"]], [f"G{n}" for n in range(10)])
+        short = {"gates": status["gates"][:-1], "fabrication_allowed": False}
+        self.assertEqual(problems(short), ["gate G9 is missing"])
+        doubled = {"gates": status["gates"] + status["gates"][:1], "fabrication_allowed": False}
+        self.assertEqual(problems(doubled), ["unknown or repeated gate G0"])
+
 
 if __name__ == "__main__":
     unittest.main()

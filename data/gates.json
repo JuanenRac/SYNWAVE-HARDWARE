@@ -23,6 +23,22 @@
     {
       "id": "G5",
       "state": "open"
+    },
+    {
+      "id": "G6",
+      "state": "open"
+    },
+    {
+      "id": "G7",
+      "state": "open"
+    },
+    {
+      "id": "G8",
+      "state": "open"
+    },
+    {
+      "id": "G9",
+      "state": "open"
     }
   ],
   "fabrication_allowed": false
