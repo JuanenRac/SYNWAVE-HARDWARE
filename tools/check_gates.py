@@ -13,9 +13,16 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parent.parent / "data" / "gates.json"
 
 
+GATES = tuple(f"G{number}" for number in range(10))
+
+
 def problems(status: dict) -> list[str]:
     states = [gate["state"] for gate in status["gates"]]
     found = [f"unknown gate state {state}" for state in states if state not in ("open", "closed")]
+    listed = [gate.get("id") for gate in status["gates"]]
+    found += [f"gate {name} is missing" for name in GATES if name not in listed]
+    found += [f"unknown or repeated gate {name}" for index, name in enumerate(listed)
+              if name not in GATES or name in listed[:index]]
     if status["fabrication_allowed"] and (not states or any(state != "closed" for state in states)):
         found.append("fabrication is allowed with open gates")
     return found

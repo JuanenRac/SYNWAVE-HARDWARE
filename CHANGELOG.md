@@ -4,6 +4,14 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Added
+
+- Checker of the single source of signals and pins (`tools/check_pins.py`, `data/pin_rules.json`, `docs/PIN_SOURCE.md`): repeated signals, contacts, nets and balls, broken or inverted P/N pairs, forbidden contacts, mixed bank voltages and views that disagree with the source. No pin table is in the repository yet; tested with made-up examples.
+
+### Fixed
+
+- The gate list holds G0 to G9, not only G0 to G5, and the checker fails when a gate is missing or repeated; all stay open.
+
 ### Changed
 
 - The name and e-mail of the author are now in the file headers and in an author section of the README in the eight languages.

@@ -1,0 +1,11 @@
+{
+  "forbidden_contacts": {
+    "ac7200_contact": {
+      "CON2.62": "EMCCLK, reserved",
+      "CON2.64": "PUDC_B"
+    }
+  },
+  "bank_voltage": {
+    "34": "1.5V"
+  }
+}
