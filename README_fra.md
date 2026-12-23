@@ -62,7 +62,7 @@ Il ne contient que de la conception. La fabrication reste bloquée tant que les 
 
 ## 🔧 Ce qui existe aujourd'hui
 
-Des dossiers de conception vides, une liste de jalons tous ouverts et un test qui maintient la fabrication bloquée. Ni schémas ni cartes.
+Des dossiers de conception vides, une liste de jalons tous ouverts et un test qui maintient la fabrication bloquée. Ni schémas ni cartes. Un vérificateur de la liste unique des signaux et des broches et des jalons G0 à G9 s'exécute avec les tests.
 
 ## 📊 État du projet
 

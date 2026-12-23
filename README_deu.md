@@ -62,7 +62,7 @@ Es enthält nur Entwurfsarbeit. Die Fertigung bleibt gesperrt, bis die Entwurfss
 
 ## 🔧 Was heute vorhanden ist
 
-Leere Entwurfsordner, eine Stufenliste mit ausschließlich offenen Stufen und ein Test, der die Fertigung gesperrt hält. Keine Schaltpläne oder Platinen.
+Leere Entwurfsordner, eine Stufenliste mit ausschließlich offenen Stufen und ein Test, der die Fertigung gesperrt hält. Keine Schaltpläne oder Platinen. Mit den Tests läuft ein Prüfprogramm für die einzige Liste der Signale und Pins und für die Gates G0 bis G9.
 
 ## 📊 Projektstatus
 
