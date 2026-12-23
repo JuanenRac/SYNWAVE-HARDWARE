@@ -6,6 +6,10 @@ All notable changes to this project are documented here.
 
 ### Added
 
+- Tests of the two checkers at their limits and with damaged inputs: placeholder values, repeated values in another case, pairs written with signs, empty, binary and cut files, unknown gate states and the exit codes.
+
+### Added
+
 - Documentation of the tests (`docs/TESTING.md`).
 - Checker of the single source of signals and pins (`tools/check_pins.py`, `docs/PIN_SOURCE.md`): repeated signals, contacts, nets and balls, broken or inverted P/N pairs, mixed bank voltages, the forbidden contacts of a private rules file and views that disagree with the source. No pin table is in the repository yet; tested with made-up examples.
 
