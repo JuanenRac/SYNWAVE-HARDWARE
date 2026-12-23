@@ -62,7 +62,7 @@ Contiene solo lavoro di progettazione. La produzione resta bloccata finché le f
 
 ## 🔧 Cosa c'è oggi
 
-Cartelle di progetto vuote, un elenco di fasi tutte aperte e un test che mantiene bloccata la produzione. Nessuno schema né scheda.
+Cartelle di progetto vuote, un elenco di fasi tutte aperte e un test che mantiene bloccata la produzione. Nessuno schema né scheda. Con i test gira un controllo dell'elenco unico di segnali e pin e dei cancelli G0-G9.
 
 ## 📊 Stato del progetto
 

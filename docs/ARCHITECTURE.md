@@ -8,6 +8,6 @@ Flow: Requirements (gates) -> SYNWAVE-HARDWARE (design files) -> Fabrication (bl
 
 ## Today
 
-Empty design folders, a gate list with every gate open and a test that keeps fabrication blocked. No schematics or boards.
+Empty design folders, a gate list with every gate open and a test that keeps fabrication blocked. No schematics or boards. A checker of the single list of signals and pins and of the gates G0 to G9 runs with the tests.
 
 ![Architecture](../images/architecture.svg)

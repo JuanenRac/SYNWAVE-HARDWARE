@@ -62,7 +62,7 @@ Contém apenas trabalho de desenho. O fabrico fica bloqueado até as fases de de
 
 ## 🔧 O que existe hoje
 
-Pastas de desenho vazias, uma lista de fases todas em aberto e um teste que mantém o fabrico bloqueado. Sem esquemas nem placas.
+Pastas de desenho vazias, uma lista de fases todas em aberto e um teste que mantém o fabrico bloqueado. Sem esquemas nem placas. Com os testes corre um verificador da lista única de sinais e pinos e das etapas G0 a G9.
 
 ## 📊 Estado do projeto
 

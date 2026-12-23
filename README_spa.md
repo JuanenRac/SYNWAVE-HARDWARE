@@ -62,7 +62,7 @@ Contiene solo trabajo de diseño. La fabricación sigue bloqueada hasta cerrar c
 
 ## 🔧 Qué hay hoy
 
-Carpetas de diseño vacías, una lista de puertas con todas abiertas y una prueba que mantiene bloqueada la fabricación. No hay esquemas ni placas.
+Carpetas de diseño vacías, una lista de puertas con todas abiertas y una prueba que mantiene bloqueada la fabricación. No hay esquemas ni placas. Con las pruebas se ejecuta un comprobador de la lista única de señales y pines y de las puertas G0 a G9.
 
 ## 📊 Estado del proyecto
 
