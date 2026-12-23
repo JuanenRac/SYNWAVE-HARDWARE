@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- README (eight languages): the quick facts give the number of automated tests. The list of repositories includes SYNWAVE-IOS.
+
 ### Added
 
 - Tests of the two checkers at their limits and with damaged inputs: placeholder values, repeated values in another case, pairs written with signs, empty, binary and cut files, unknown gate states and the exit codes.
