@@ -6,6 +6,7 @@ All notable changes to this project are documented here.
 
 ### Added
 
+- Documentation of the tests (`docs/TESTING.md`).
 - Checker of the single source of signals and pins (`tools/check_pins.py`, `docs/PIN_SOURCE.md`): repeated signals, contacts, nets and balls, broken or inverted P/N pairs, mixed bank voltages, the forbidden contacts of a private rules file and views that disagree with the source. No pin table is in the repository yet; tested with made-up examples.
 
 ### Fixed
