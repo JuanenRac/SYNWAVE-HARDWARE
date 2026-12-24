@@ -32,7 +32,7 @@ CERN-OHL-S-2.0 - see LICENSE
 
 ---
 
-**Ehrlicher Stand:** Dieses Repository ist ein Grundgerüst. Umgesetzt ist nur, was unten aufgeführt ist, und nichts lief auf echter SYNWAVE-Hardware.
+**Ehrlicher Stand:** Dieses Repository ist in einer frühen Phase. Umgesetzt ist nur, was unten aufgeführt ist, und nichts lief auf echter SYNWAVE-Hardware.
 
 ---
 
@@ -41,7 +41,7 @@ CERN-OHL-S-2.0 - see LICENSE
 | | |
 |---|---|
 | Version | `0.0.1` |
-| Reifegrad | Grundgerüst |
+| Reifegrad | Frühe Phase |
 | Technik | KiCad |
 | Ziel | Trägerplatine |
 | Lizenz | CERN-OHL-S-2.0 |
@@ -69,7 +69,7 @@ Leere Entwurfsordner, eine Stufenliste mit ausschließlich offenen Stufen und ei
 
 | Punkt | Stand |
 |---|---|
-| Grundgerüst, Tests und CI | 🟡 |
+| Struktur, Tests und CI | 🟡 |
 | Funktionen | 💡 |
 | Prüfung auf echter Hardware | 🔴 |
 

@@ -32,7 +32,7 @@ CERN-OHL-S-2.0 - see LICENSE
 
 ---
 
-**État réel:** Ce dépôt est une ossature. Rien n'est implémenté au-delà de ce qui est indiqué ci-dessous, et rien n'a fonctionné sur du matériel SYNWAVE réel.
+**État réel:** Ce dépôt en est à ses débuts. Seul ce qui est indiqué ci-dessous est implémenté, et rien n'a fonctionné sur du matériel SYNWAVE réel.
 
 ---
 
@@ -41,7 +41,7 @@ CERN-OHL-S-2.0 - see LICENSE
 | | |
 |---|---|
 | Version | `0.0.1` |
-| Maturité | Ossature |
+| Maturité | Phase initiale |
 | Technologies | KiCad |
 | Cible | Carte porteuse |
 | Licence | CERN-OHL-S-2.0 |
@@ -69,7 +69,7 @@ Des dossiers de conception vides, une liste de jalons tous ouverts et un test qu
 
 | Élément | État |
 |---|---|
-| Ossature, tests et CI | 🟡 |
+| Structure, tests et CI | 🟡 |
 | Fonctions | 💡 |
 | Validation sur matériel réel | 🔴 |
 

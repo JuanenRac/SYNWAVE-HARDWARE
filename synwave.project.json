@@ -18,5 +18,5 @@
   "parent": "SYNWAVE-CORE",
   "native_version": "0.0.1",
   "build": "python -m unittest discover -s tests",
-  "notes": "Repository skeleton. Design folders and a gate list that keeps fabrication blocked; test. Nothing has run on SYNWAVE hardware."
+  "notes": "Design folders without schematics or boards yet, a gate list that keeps fabrication blocked and a checker of the signal and pin list. Nothing has run on SYNWAVE hardware."
 }
