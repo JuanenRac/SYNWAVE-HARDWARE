@@ -32,7 +32,7 @@ CERN-OHL-S-2.0 - see LICENSE
 
 ---
 
-**Stato reale:** Questo repository è uno scheletro. Non è implementato nulla oltre a quanto elencato sotto e nulla è stato eseguito su hardware SYNWAVE reale.
+**Stato reale:** Questo repository è in una fase iniziale. È implementato solo quanto elencato sotto e nulla è stato eseguito su hardware SYNWAVE reale.
 
 ---
 
@@ -41,7 +41,7 @@ CERN-OHL-S-2.0 - see LICENSE
 | | |
 |---|---|
 | Versione | `0.0.1` |
-| Maturità | Scheletro |
+| Maturità | Fase iniziale |
 | Tecnologie | KiCad |
 | Destinazione | Scheda carrier |
 | Licenza | CERN-OHL-S-2.0 |
@@ -69,7 +69,7 @@ Cartelle di progetto vuote, un elenco di fasi tutte aperte e un test che mantien
 
 | Voce | Stato |
 |---|---|
-| Scheletro, test e CI | 🟡 |
+| Struttura, test e CI | 🟡 |
 | Funzioni | 💡 |
 | Validazione su hardware reale | 🔴 |
 

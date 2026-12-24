@@ -32,7 +32,7 @@ CERN-OHL-S-2.0 - see LICENSE
 
 ---
 
-**Estado real:** Este repositorio es un esqueleto. No hay nada implementado más allá de lo que se indica abajo y nada se ha probado en hardware real de SYNWAVE.
+**Estado real:** Este repositorio está en una fase inicial. Solo está implementado lo que se indica abajo y nada se ha probado en hardware real de SYNWAVE.
 
 ---
 
@@ -41,7 +41,7 @@ CERN-OHL-S-2.0 - see LICENSE
 | | |
 |---|---|
 | Versión | `0.0.1` |
-| Madurez | Esqueleto |
+| Madurez | Fase inicial |
 | Tecnología | KiCad |
 | Destino | Placa portadora |
 | Licencia | CERN-OHL-S-2.0 |
@@ -69,7 +69,7 @@ Carpetas de diseño vacías, una lista de puertas con todas abiertas y una prueb
 
 | Elemento | Estado |
 |---|---|
-| Esqueleto, pruebas y CI | 🟡 |
+| Estructura, pruebas y CI | 🟡 |
 | Funciones | 💡 |
 | Validación en hardware real | 🔴 |
 
