@@ -4,6 +4,8 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+- CI: a push starts the workflow only on `main`, so a pull request is checked once.
+
 ## [0.0.1] - Pin, gate and test checks
 
 - README (eight languages): the quick facts give the number of automated tests. The list of repositories includes SYNWAVE-IOS.
